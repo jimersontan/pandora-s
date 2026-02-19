@@ -1,32 +1,70 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Webpage</title>
-    <link rel="stylesheet" href="about.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Jimerson Tan — Web developer and designer.">
+    <title>About | Jimerson Tan</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">JT</span>
+                Jimerson Tan
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="learning.html" class="active">Learning</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <h1 id="id1">Welcome To Our About Page</h1>
-    <button type="button" onclick="changeColor()">
-        Click Me To Glow
-    </button>
+    <main>
+        <section class="hero hero-sm">
+            <h1>About Me</h1>
+        </section>
 
-    <script>
-        function changeColor() {
-            document.getElementById("id1").style.color = "white";
-             document.getElementById("id2").style.color = "white";
-              document.getElementById("id3").style.color = "white";
-        }
-    </script>
-    <h1 id="id2">This website is dedicated to showcasing amazing Avatar scenes.</h1>
- <h1 id="id3">This Page is not complete</h1>
+        <section class="about-content">
+            <div class="about-intro">
+                <p>
+                    I'm a web developer and designer focused on building clean, functional, and user-friendly experiences.
+                </p>
+                <p>
+                    My work spans front-end development, responsive design, and creating intuitive interfaces. I believe in simplicity, clarity, and attention to detail.
+                </p>
+                <h2>Skills</h2>
+                <ul class="skills-list">
+                    <li>HTML, CSS, JavaScript</li>
+                    <li>Responsive Web Design</li>
+                    <li>UI / UX Principles</li>
+                </ul>
+                <h2>Learning &amp; Growth</h2>
+                <p>
+                    I focus on front-end development and user-centered design. This includes writing semantic HTML, building responsive layouts with CSS, and adding interactivity with JavaScript. I also study UI/UX principles to create interfaces that are both functional and enjoyable to use.
+                </p>
+            </div>
+        </section>
+    </main>
 
- 
+    <footer class="footer">
+        <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="learning.html" class="active">Learning</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2024 Jimerson Tan. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
-<footer>
-     <ul>
-        <li><a href="home.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
 </html>

@@ -1,41 +1,124 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Webpage</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jimerson Tan — Full-Stack Developer &amp; Creative Problem Solver. Professional portfolio.">
+    <title>Jimerson Tan | Portfolio</title>
     <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-    <h1 id="id1">Welcome To Pandora!</h1>
-    <button type="button" onclick="changeColor()">
-        Click Me To Glow
-    </button>
-
-    <script>
-        function changeColor() {
-            document.getElementById("id1").style.color = "white";
-            document.getElementById("id2").style.color = "white";
-             document.getElementById("id3").style.color = "white";
-             document.getElementById("id4").style.color = "white";
+    <style>
+        .logo-badge {
+            color: rgb(9, 9, 9);
+            font-weight: bold;
+            margin-right: 5px;
         }
-    </script>
-<main>
- <h1 id="id2"> Welcome to the magical world of Avatar.</h1>
-<img src="download.png"  width="500" height="300">
+    </style>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">JT</span>
+                Jimerson Tan
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="learning.html">Learning</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<h1 id="id3">Explore the breathtaking scenes from the Avatar universe.</h1>
-<img src="download1.jpg"  width="500" height="300">
-<h1 id="id4">This Page is not complete</h1>
+    <main>
+        <section class="hero hero-split">
+            <div class="hero-content">
+                <span class="welcome-badge">WELCOME TO MY PORTFOLIO</span>
+                <h1>Hi, I'm <span class="name-gradient">Jimerson Tan</span></h1>
+                <p class="hero-role">Full-Stack Developer &amp; Creative Problem Solver</p>
+                <p class="hero-intro">
+                    I build beautiful, responsive web applications that users love. With a passion for clean code and exceptional user experiences, I transform ideas into elegant digital solutions.
+                </p>
+                <div class="skill-badges">
+                    <span class="skill-badge">Fast &amp; Responsive</span>
+                    <span class="skill-badge">Modern Design</span>
+                    <span class="skill-badge">Clean Code</span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="projects.html" class="btn-primary">View My Work <span class="btn-arrow">→</span></a>
+                    <div class="cta-box">
+                        <a href="contact.html" class="btn-outline">Get In Touch</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-context">
+                <div class="context-card">
+                    <h3>Professional Focus</h3>
+                    <p>Web development with expertise in front-end and back-end technologies. Delivering scalable solutions with attention to performance, accessibility, and maintainability.</p>
+                    <ul class="context-list">
+                        <li>React &amp; Node.js</li>
+                        <li>HTML, CSS, JavaScript</li>
+                        <li>Responsive &amp; Accessible Design</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-</main>
+        <section class="stats">
+            <div class="stat-item">
+                <span class="stat-number">3+</span>
+                <span class="stat-label">PROJECTS</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">6+</span>
+                <span class="stat-label">TECHNOLOGIES</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">30%</span>
+                <span class="stat-label">RESPONSIVE</span>
+            </div>
+        </section>
 
-</body>
+        <section class="about-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>I'm a web developer and designer focused on building clean, functional, and user-friendly experiences.</p>
+                        <p>My work spans front-end development, responsive design, and creating intuitive interfaces. I believe in simplicity, clarity, and attention to detail.</p>
+                        
+                        <h3>Skills</h3>
+                        <ul class="skills-list">
+                            <li>HTML, CSS, JavaScript</li>
+                            <li>Responsive Web Design</li>
+                            <li>UI / UX Principles</li>
+                            <li>React & Node.js</li>
+                            <li>Clean Code & Best Practices</li>
+                        </ul>
+                        
+                        <h3>Learning & Growth</h3>
+                        <p>I'm passionate about continuous learning and staying updated with the latest web technologies. My focus includes writing semantic HTML, building responsive layouts with modern CSS, and creating interactive experiences with JavaScript. I also study UI/UX principles to craft interfaces that are both functional and enjoyable to use.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
-<footer>
-        <ul>
-            <li><a href="home.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
+    <footer class="footer">
+        <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="learning.html">Learning</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
-</footer>
+        <p class="footer-copy">&copy; 2024 Jimerson Tan. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
 </html>

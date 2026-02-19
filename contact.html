@@ -1,32 +1,68 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Webpage</title>
-    <link rel="stylesheet" href="contact.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Jimerson Tan — Get in touch for projects and collaboration.">
+    <title>Contact | Jimerson Tan</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">
+                <span class="logo-badge">JT</span>
+                Jimerson Tan
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="learning.html">Learning</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <h1 id="id1">Welcome To Our Contact Page</h1>
-    <button type="button" onclick="changeColor()">
-        Click Me To Glow
-    </button>
+    <main>
+        <section class="hero hero-sm">
+            <h1>Contact</h1>
+            <p class="hero-sub">Have a project in mind? Let's talk.</p>
+        </section>
 
-    <script>
-        function changeColor() {
-            document.getElementById("id1").style.color = "white";
-             document.getElementById("id2").style.color = "white";
-              document.getElementById("id4").style.color = "white";
-        }
-    </script>
-<h1 id="id2">Start exploring now and enter the world of Avatar.</h1>
- <h1 id="id4">This Page is not complete</h1>
+        <section class="contact-section">
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </section>
+    </main>
 
+    <footer class="footer">
+        <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="learning.html">Learning</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2024 Jimerson Tan. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
-<footer>
-     <ul>
-        <li><a href="home.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</footer>
 </html>
