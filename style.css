@@ -33,7 +33,6 @@ body {
     flex-direction: column;
 }
 
-/* Header & Nav */
 .header {
     position: sticky;
     top: 0;
@@ -119,7 +118,6 @@ body {
     border-radius: 1px;
 }
 
-/* Main Content */
 main {
     flex: 1;
     max-width: 1100px;
@@ -128,7 +126,6 @@ main {
     width: 100%;
 }
 
-/* Hero */
 .hero {
     padding: 3rem 1rem 4rem;
 }
@@ -151,7 +148,6 @@ main {
     margin: 0 auto;
 }
 
-/* Hero Split Layout (Home) */
 .hero-split {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -297,7 +293,7 @@ main {
     bottom: 0;
     left: 50%;
     transform: translateX(-50%);
-    width: 80px;
+    width: 1050px;
     height: 3px;
     background: var(--accent);
     border-radius: 3px;
@@ -356,7 +352,7 @@ main {
     font-weight: bold;
 }
 
-/* Responsive adjustments */
+/* Professional Focus */
 @media (max-width: 768px) {
     .about-section {
         padding: 3rem 0;
@@ -376,7 +372,7 @@ main {
     }
 }
 
-/* Hero Context (right side - professional summary) */
+/* Hero Context  */
 .hero-context {
     display: flex;
     align-items: center;
@@ -453,7 +449,7 @@ main {
     color: var(--text-muted);
 }
 
-/* Project Cards */
+/* Project Section */
 .project-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -540,7 +536,7 @@ main {
     text-decoration: underline;
 }
 
-/* About (legacy page) */
+/* About Bottom of my homepage*/
 .about-content {
     padding-bottom: 3rem;
 }
@@ -582,7 +578,7 @@ main {
     color: var(--accent);
 }
 
-/* Learning */
+/* My Learning Section*/
 .learning-content {
     padding-bottom: 3rem;
 }
@@ -636,87 +632,8 @@ main {
     line-height: 1.55;
 }
 
-/* Contact */
-.contact-section {
-    padding-bottom: 3rem;
-}
 
-.contact-form {
-    max-width: 440px;
-    margin: 0 auto;
-    text-align: left;
-}
-
-.form-group {
-    margin-bottom: 1.35rem;
-}
-
-.form-group label {
-    display: block;
-    margin-bottom: 0.5rem;
-    font-size: 0.9rem;
-    font-weight: 500;
-    color: var(--text);
-}
-
-.form-group input,
-.form-group textarea {
-    width: 100%;
-    padding: 0.75rem 1rem;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    background: var(--bg-elevated);
-    color: var(--text);
-    font-family: inherit;
-    font-size: 1rem;
-    transition: border-color 0.2s;
-}
-
-.form-group input::placeholder,
-.form-group textarea::placeholder {
-    color: var(--text-muted);
-}
-
-.form-group textarea {
-    min-height: 130px;
-    resize: vertical;
-}
-
-.form-group input:focus,
-.form-group textarea:focus {
-    outline: none;
-    border-color: var(--accent);
-}
-
-.form-group .error {
-    color: #f85149;
-    font-size: 0.8rem;
-    margin-top: 0.35rem;
-}
-
-.btn-submit {
-    width: 100%;
-    padding: 0.85rem;
-    background: var(--accent);
-    color: #fff;
-    border: none;
-    border-radius: 8px;
-    font-size: 1rem;
-    font-weight: 500;
-    cursor: pointer;
-    transition: opacity 0.2s;
-}
-
-.btn-submit:hover {
-    opacity: 0.9;
-}
-
-.btn-submit:disabled {
-    opacity: 0.6;
-    cursor: not-allowed;
-}
-
-/* Footer */
+/* Footer Section */
 .footer {
     border-top: 1px solid var(--border);
     padding: 2rem 1.5rem;
